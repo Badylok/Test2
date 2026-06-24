@@ -1,3 +1,13 @@
-public record Location(int x, int y) {
-
+public record Location(
+        String id,
+        String name,
+        String countryCode,
+        double latitude,
+        double longitude,
+        String timezone
+) implements Identifiable<String> {
+    @Override
+    public String getId() {
+        return id;
+    }
 }
