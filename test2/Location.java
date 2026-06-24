@@ -1,3 +1,5 @@
+package test2;
+
 public record Location(
         String id,
         String name,
@@ -6,6 +8,7 @@ public record Location(
         double longitude,
         String timezone
 ) implements Identifiable<String> {
+
     @Override
     public String getId() {
         return id;

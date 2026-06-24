@@ -1,3 +1,5 @@
+package test2;
+
 import java.time.LocalDateTime;
 
 public record WeatherReading(
